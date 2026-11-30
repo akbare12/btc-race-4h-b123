@@ -23,7 +23,13 @@ stop/trailing, dan quota engine dengan micro-probe.
 
 ## Hasil grade-local
 
-(Terisi setelah grade-local pertama.)
+- Commit: `4b6785057036c360f000c13206129d1a92ba5d27`
+- Net PnL: **+$12,805404** (return 0,012805404)
+- Trading: **23 trade**, win rate 9,09%, max drawdown 0,76%, **0 rejected**
+- Fees: $1,993528; pada 2x fees net PnL +$10,807099
+- Guardrails: met (trades ok, symbols ok, drawdown ok)
+- action_log_sha256: `a89935d4ae639a8157c1756041a362b59b42614b73760a87cbe2855d73d3d308`
+- L1 regrade: reproduced byte for byte
 
 ## Cara jalan
 
